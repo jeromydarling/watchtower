@@ -1,0 +1,31 @@
+{
+  "kind": "incident_opened",
+  "project": {
+    "name": "Auxilium",
+    "slug": "auxilium",
+    "repo": "jeromydarling/auxilium",
+    "health_url": "https://auxiliumos.com",
+    "critical": false
+  },
+  "prev_status": "ok",
+  "current": {
+    "slug": "auxilium",
+    "name": "Auxilium",
+    "status": "down",
+    "http_status": null,
+    "latency_ms": 5015,
+    "checks": {},
+    "version": null,
+    "error": "fetch failed",
+    "checked_at": "2026-12-02T18:57:22.194Z",
+    "dns_ok": true,
+    "dns_error": null,
+    "ssl_days_until_expiry": 80,
+    "ssl_issuer": "Google Trust Services",
+    "ssl_error": null,
+    "last_deploy_at": "2026-10-10T14:28:23Z",
+    "last_deploy_source": "github"
+  },
+  "narrative": "Auxilium just went down.\n\nWatchtower tried to reach it at Dec 2, 2026, 12:57 PM Central and got: fetch failed.\n\nLast deploy: 10/10/2026, 9:28:23 AM Central (github).\n\nThis project is tier 2.\n\nRunbook: https://github.com/jeromydarling/watchtower/blob/main/runbooks/auxilium.md\n\nRepo: https://github.com/jeromydarling/auxilium",
+  "urgent": false
+}
