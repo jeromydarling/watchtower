@@ -1,0 +1,31 @@
+{
+  "kind": "incident_resolved",
+  "project": {
+    "name": "Auxilium",
+    "slug": "auxilium",
+    "repo": "jeromydarling/auxilium",
+    "health_url": "https://auxiliumos.com",
+    "critical": false
+  },
+  "prev_status": "down",
+  "current": {
+    "slug": "auxilium",
+    "name": "Auxilium",
+    "status": "ok",
+    "http_status": 200,
+    "latency_ms": 1380,
+    "checks": {},
+    "version": null,
+    "error": null,
+    "checked_at": "2026-12-02T19:15:02.486Z",
+    "dns_ok": true,
+    "dns_error": null,
+    "ssl_days_until_expiry": 80,
+    "ssl_issuer": "Google Trust Services",
+    "ssl_error": null,
+    "last_deploy_at": "2026-10-10T14:28:23Z",
+    "last_deploy_source": "github"
+  },
+  "narrative": "Auxilium is back up as of Dec 2, 2026, 1:15 PM Central. No action needed.",
+  "urgent": false
+}
