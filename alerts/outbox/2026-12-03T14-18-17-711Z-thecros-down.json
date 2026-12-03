@@ -1,0 +1,31 @@
+{
+  "kind": "incident_opened",
+  "project": {
+    "name": "CROS",
+    "slug": "thecros",
+    "repo": "jeromydarling/thecros",
+    "health_url": "https://thecros.lovable.app",
+    "critical": true
+  },
+  "prev_status": "ok",
+  "current": {
+    "slug": "thecros",
+    "name": "CROS",
+    "status": "down",
+    "http_status": 500,
+    "latency_ms": 2014,
+    "checks": {},
+    "version": null,
+    "error": "HTTP 500",
+    "checked_at": "2026-12-03T14:18:17.711Z",
+    "dns_ok": true,
+    "dns_error": null,
+    "ssl_days_until_expiry": 36,
+    "ssl_issuer": "Google Trust Services",
+    "ssl_error": null,
+    "last_deploy_at": null,
+    "last_deploy_source": null
+  },
+  "narrative": "CROS just went down.\n\nWatchtower tried to reach it at Dec 3, 2026, 8:18 AM Central and got: HTTP 500.\n\nThis is a TIER 1 project.\n\nRunbook: https://github.com/jeromydarling/watchtower/blob/main/runbooks/thecros.md\n\nRepo: https://github.com/jeromydarling/thecros",
+  "urgent": true
+}

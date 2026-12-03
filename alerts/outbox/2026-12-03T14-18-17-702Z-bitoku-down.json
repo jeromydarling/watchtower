@@ -1,0 +1,31 @@
+{
+  "kind": "incident_opened",
+  "project": {
+    "name": "Bitoku",
+    "slug": "bitoku",
+    "repo": "jeromydarling/bitoku-949e0ed7",
+    "health_url": "https://bitoku.app",
+    "critical": false
+  },
+  "prev_status": "ok",
+  "current": {
+    "slug": "bitoku",
+    "name": "Bitoku",
+    "status": "down",
+    "http_status": 500,
+    "latency_ms": 1542,
+    "checks": {},
+    "version": null,
+    "error": "HTTP 500",
+    "checked_at": "2026-12-03T14:18:17.702Z",
+    "dns_ok": true,
+    "dns_error": null,
+    "ssl_days_until_expiry": 89,
+    "ssl_issuer": "Google Trust Services",
+    "ssl_error": null,
+    "last_deploy_at": null,
+    "last_deploy_source": null
+  },
+  "narrative": "Bitoku just went down.\n\nWatchtower tried to reach it at Dec 3, 2026, 8:18 AM Central and got: HTTP 500.\n\nThis project is tier 2.\n\nRunbook: https://github.com/jeromydarling/watchtower/blob/main/runbooks/bitoku.md\n\nRepo: https://github.com/jeromydarling/bitoku-949e0ed7",
+  "urgent": false
+}

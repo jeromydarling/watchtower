@@ -1,0 +1,31 @@
+{
+  "kind": "incident_opened",
+  "project": {
+    "name": "Hortus",
+    "slug": "hortus",
+    "repo": "jeromydarling/hortus-claude-s-garden",
+    "health_url": "https://hortus.life",
+    "critical": true
+  },
+  "prev_status": "ok",
+  "current": {
+    "slug": "hortus",
+    "name": "Hortus",
+    "status": "down",
+    "http_status": 503,
+    "latency_ms": 1321,
+    "checks": {},
+    "version": null,
+    "error": "HTTP 503",
+    "checked_at": "2026-12-03T14:18:17.677Z",
+    "dns_ok": true,
+    "dns_error": null,
+    "ssl_days_until_expiry": 49,
+    "ssl_issuer": "Google Trust Services",
+    "ssl_error": null,
+    "last_deploy_at": null,
+    "last_deploy_source": null
+  },
+  "narrative": "Hortus just went down.\n\nWatchtower tried to reach it at Dec 3, 2026, 8:18 AM Central and got: HTTP 503.\n\nThis is a TIER 1 project.\n\nRunbook: https://github.com/jeromydarling/watchtower/blob/main/runbooks/hortus.md\n\nRepo: https://github.com/jeromydarling/hortus-claude-s-garden",
+  "urgent": true
+}

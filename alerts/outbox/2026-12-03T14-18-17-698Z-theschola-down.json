@@ -1,0 +1,31 @@
+{
+  "kind": "incident_opened",
+  "project": {
+    "name": "The Schola",
+    "slug": "theschola",
+    "repo": "jeromydarling/theschola",
+    "health_url": "https://theschola.app",
+    "critical": true
+  },
+  "prev_status": "ok",
+  "current": {
+    "slug": "theschola",
+    "name": "The Schola",
+    "status": "down",
+    "http_status": 503,
+    "latency_ms": 1646,
+    "checks": {},
+    "version": null,
+    "error": "HTTP 503",
+    "checked_at": "2026-12-03T14:18:17.698Z",
+    "dns_ok": true,
+    "dns_error": null,
+    "ssl_days_until_expiry": 55,
+    "ssl_issuer": "Google Trust Services",
+    "ssl_error": null,
+    "last_deploy_at": null,
+    "last_deploy_source": null
+  },
+  "narrative": "The Schola just went down.\n\nWatchtower tried to reach it at Dec 3, 2026, 8:18 AM Central and got: HTTP 503.\n\nThis is a TIER 1 project.\n\nRunbook: https://github.com/jeromydarling/watchtower/blob/main/runbooks/theschola.md\n\nRepo: https://github.com/jeromydarling/theschola",
+  "urgent": true
+}

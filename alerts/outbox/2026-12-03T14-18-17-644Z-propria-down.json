@@ -1,0 +1,31 @@
+{
+  "kind": "incident_opened",
+  "project": {
+    "name": "Propria",
+    "slug": "propria",
+    "repo": "jeromydarling/propria-aac78f12",
+    "health_url": "https://propria.land",
+    "critical": false
+  },
+  "prev_status": "ok",
+  "current": {
+    "slug": "propria",
+    "name": "Propria",
+    "status": "down",
+    "http_status": 503,
+    "latency_ms": 600,
+    "checks": {},
+    "version": null,
+    "error": "HTTP 503",
+    "checked_at": "2026-12-03T14:18:17.644Z",
+    "dns_ok": true,
+    "dns_error": null,
+    "ssl_days_until_expiry": 83,
+    "ssl_issuer": "Google Trust Services",
+    "ssl_error": null,
+    "last_deploy_at": null,
+    "last_deploy_source": null
+  },
+  "narrative": "Propria just went down.\n\nWatchtower tried to reach it at Dec 3, 2026, 8:18 AM Central and got: HTTP 503.\n\nThis project is tier 2.\n\nRunbook: https://github.com/jeromydarling/watchtower/blob/main/runbooks/propria.md\n\nRepo: https://github.com/jeromydarling/propria-aac78f12",
+  "urgent": false
+}

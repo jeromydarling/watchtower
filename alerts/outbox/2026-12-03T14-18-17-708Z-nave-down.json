@@ -1,0 +1,31 @@
+{
+  "kind": "incident_opened",
+  "project": {
+    "name": "The Great Nave",
+    "slug": "nave",
+    "repo": "jeromydarling/thegreatnave-49ebb963",
+    "health_url": "https://thegreatnave.lovable.app",
+    "critical": false
+  },
+  "prev_status": "ok",
+  "current": {
+    "slug": "nave",
+    "name": "The Great Nave",
+    "status": "down",
+    "http_status": 503,
+    "latency_ms": 1945,
+    "checks": {},
+    "version": null,
+    "error": "HTTP 503",
+    "checked_at": "2026-12-03T14:18:17.708Z",
+    "dns_ok": true,
+    "dns_error": null,
+    "ssl_days_until_expiry": 36,
+    "ssl_issuer": "Google Trust Services",
+    "ssl_error": null,
+    "last_deploy_at": null,
+    "last_deploy_source": null
+  },
+  "narrative": "The Great Nave just went down.\n\nWatchtower tried to reach it at Dec 3, 2026, 8:18 AM Central and got: HTTP 503.\n\nThis project is tier 2.\n\nRunbook: https://github.com/jeromydarling/watchtower/blob/main/runbooks/nave.md\n\nRepo: https://github.com/jeromydarling/thegreatnave-49ebb963",
+  "urgent": false
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "incident_opened",
+  "project": {
+    "name": "Convivium",
+    "slug": "convivium",
+    "repo": "jeromydarling/convivium",
+    "health_url": "https://convivium.lovable.app",
+    "critical": false
+  },
+  "prev_status": "ok",
+  "current": {
+    "slug": "convivium",
+    "name": "Convivium",
+    "status": "down",
+    "http_status": 503,
+    "latency_ms": 928,
+    "checks": {},
+    "version": null,
+    "error": "HTTP 503",
+    "checked_at": "2026-12-03T14:18:17.660Z",
+    "dns_ok": true,
+    "dns_error": null,
+    "ssl_days_until_expiry": 36,
+    "ssl_issuer": "Google Trust Services",
+    "ssl_error": null,
+    "last_deploy_at": null,
+    "last_deploy_source": null
+  },
+  "narrative": "Convivium just went down.\n\nWatchtower tried to reach it at Dec 3, 2026, 8:18 AM Central and got: HTTP 503.\n\nThis project is tier 2.\n\nRunbook: https://github.com/jeromydarling/watchtower/blob/main/runbooks/convivium.md\n\nRepo: https://github.com/jeromydarling/convivium",
+  "urgent": false
+}

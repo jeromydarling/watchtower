@@ -1,0 +1,31 @@
+{
+  "kind": "incident_opened",
+  "project": {
+    "name": "Aequitas",
+    "slug": "aequitas",
+    "repo": "jeromydarling/aequitas",
+    "health_url": "https://aequitas-os.com",
+    "critical": false
+  },
+  "prev_status": "ok",
+  "current": {
+    "slug": "aequitas",
+    "name": "Aequitas",
+    "status": "down",
+    "http_status": 503,
+    "latency_ms": 1716,
+    "checks": {},
+    "version": null,
+    "error": "HTTP 503",
+    "checked_at": "2026-12-03T14:18:17.695Z",
+    "dns_ok": true,
+    "dns_error": null,
+    "ssl_days_until_expiry": 42,
+    "ssl_issuer": "Google Trust Services",
+    "ssl_error": null,
+    "last_deploy_at": null,
+    "last_deploy_source": null
+  },
+  "narrative": "Aequitas just went down.\n\nWatchtower tried to reach it at Dec 3, 2026, 8:18 AM Central and got: HTTP 503.\n\nThis project is tier 2.\n\nRunbook: https://github.com/jeromydarling/watchtower/blob/main/runbooks/aequitas.md\n\nRepo: https://github.com/jeromydarling/aequitas",
+  "urgent": false
+}
