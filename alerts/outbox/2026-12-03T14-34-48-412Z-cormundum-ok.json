@@ -1,0 +1,31 @@
+{
+  "kind": "incident_resolved",
+  "project": {
+    "name": "Cor Mundum",
+    "slug": "cormundum",
+    "repo": "jeromydarling/cormundum",
+    "health_url": "https://cormundum.lovable.app",
+    "critical": false
+  },
+  "prev_status": "down",
+  "current": {
+    "slug": "cormundum",
+    "name": "Cor Mundum",
+    "status": "ok",
+    "http_status": 200,
+    "latency_ms": 3090,
+    "checks": {},
+    "version": null,
+    "error": null,
+    "checked_at": "2026-12-03T14:34:48.412Z",
+    "dns_ok": true,
+    "dns_error": null,
+    "ssl_days_until_expiry": 36,
+    "ssl_issuer": "Google Trust Services",
+    "ssl_error": null,
+    "last_deploy_at": null,
+    "last_deploy_source": null
+  },
+  "narrative": "Cor Mundum is back up as of Dec 3, 2026, 8:34 AM Central. No action needed.",
+  "urgent": false
+}

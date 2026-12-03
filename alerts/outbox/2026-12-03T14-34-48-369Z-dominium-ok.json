@@ -1,0 +1,31 @@
+{
+  "kind": "incident_resolved",
+  "project": {
+    "name": "Dominium",
+    "slug": "dominium",
+    "repo": "jeromydarling/dominium",
+    "health_url": "https://dominiumapp.lovable.app",
+    "critical": false
+  },
+  "prev_status": "down",
+  "current": {
+    "slug": "dominium",
+    "name": "Dominium",
+    "status": "ok",
+    "http_status": 200,
+    "latency_ms": 763,
+    "checks": {},
+    "version": null,
+    "error": null,
+    "checked_at": "2026-12-03T14:34:48.369Z",
+    "dns_ok": true,
+    "dns_error": null,
+    "ssl_days_until_expiry": 36,
+    "ssl_issuer": "Google Trust Services",
+    "ssl_error": null,
+    "last_deploy_at": null,
+    "last_deploy_source": null
+  },
+  "narrative": "Dominium is back up as of Dec 3, 2026, 8:34 AM Central. No action needed.",
+  "urgent": false
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "incident_resolved",
+  "project": {
+    "name": "Heritage Kitchen",
+    "slug": "heritage-kitchen",
+    "repo": "jeromydarling/heritage-kitchen",
+    "health_url": "https://heritage-kitchen-app.lovable.app",
+    "critical": false
+  },
+  "prev_status": "down",
+  "current": {
+    "slug": "heritage-kitchen",
+    "name": "Heritage Kitchen",
+    "status": "ok",
+    "http_status": 200,
+    "latency_ms": 3069,
+    "checks": {},
+    "version": null,
+    "error": null,
+    "checked_at": "2026-12-03T14:34:48.420Z",
+    "dns_ok": true,
+    "dns_error": null,
+    "ssl_days_until_expiry": 36,
+    "ssl_issuer": "Google Trust Services",
+    "ssl_error": null,
+    "last_deploy_at": "2026-05-26T15:40:26Z",
+    "last_deploy_source": "github"
+  },
+  "narrative": "Heritage Kitchen is back up as of Dec 3, 2026, 8:34 AM Central. No action needed.",
+  "urgent": false
+}

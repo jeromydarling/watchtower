@@ -1,0 +1,31 @@
+{
+  "kind": "incident_resolved",
+  "project": {
+    "name": "Via Publica",
+    "slug": "viapublica",
+    "repo": "jeromydarling/via-publica",
+    "health_url": "https://theviapublica.app",
+    "critical": false
+  },
+  "prev_status": "down",
+  "current": {
+    "slug": "viapublica",
+    "name": "Via Publica",
+    "status": "ok",
+    "http_status": 200,
+    "latency_ms": 1140,
+    "checks": {},
+    "version": null,
+    "error": null,
+    "checked_at": "2026-12-03T14:34:48.382Z",
+    "dns_ok": true,
+    "dns_error": null,
+    "ssl_days_until_expiry": 45,
+    "ssl_issuer": "Google Trust Services",
+    "ssl_error": null,
+    "last_deploy_at": null,
+    "last_deploy_source": null
+  },
+  "narrative": "Via Publica is back up as of Dec 3, 2026, 8:34 AM Central. No action needed.",
+  "urgent": false
+}
