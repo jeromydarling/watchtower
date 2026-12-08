@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:53:59.638Z",
+  "generated_at": "2026-12-08T08:10:19.151Z",
   "projects": [
     {
       "name": "Communis",
@@ -9,9 +9,9 @@
       "health_url": "https://communis.group",
       "current": {
         "status": "ok",
-        "latency_ms": 683,
+        "latency_ms": 525,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.702Z",
+        "checked_at": "2026-12-08T08:10:12.793Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -39,9 +39,9 @@
       "health_url": "https://dominiumapp.lovable.app",
       "current": {
         "status": "ok",
-        "latency_ms": 653,
+        "latency_ms": 577,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.711Z",
+        "checked_at": "2026-12-08T08:10:12.804Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -69,16 +69,16 @@
       "health_url": "https://successio.jer-f84.workers.dev",
       "current": {
         "status": "ok",
-        "latency_ms": 1229,
+        "latency_ms": 896,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.713Z",
+        "checked_at": "2026-12-08T08:10:12.805Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
         "ssl_days_until_expiry": 49,
         "ssl_issuer": "Let's Encrypt",
-        "last_deploy_at": "2026-10-13T20:41:45Z",
-        "last_deploy_source": "github"
+        "last_deploy_at": null,
+        "last_deploy_source": null
       },
       "uptime": {
         "last_24h": 100,
@@ -99,9 +99,9 @@
       "health_url": "https://thefabrica.app",
       "current": {
         "status": "ok",
-        "latency_ms": 739,
+        "latency_ms": 688,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.715Z",
+        "checked_at": "2026-12-08T08:10:12.808Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -129,16 +129,16 @@
       "health_url": "https://culina.life",
       "current": {
         "status": "ok",
-        "latency_ms": 434,
+        "latency_ms": 329,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.716Z",
+        "checked_at": "2026-12-08T08:10:12.809Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
         "ssl_days_until_expiry": 79,
         "ssl_issuer": "Google Trust Services",
-        "last_deploy_at": "2026-08-21T21:38:54Z",
-        "last_deploy_source": "github"
+        "last_deploy_at": null,
+        "last_deploy_source": null
       },
       "uptime": {
         "last_24h": 100,
@@ -159,16 +159,16 @@
       "health_url": "https://thriftos.jer-f84.workers.dev",
       "current": {
         "status": "ok",
-        "latency_ms": 577,
+        "latency_ms": 454,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.718Z",
+        "checked_at": "2026-12-08T08:10:12.811Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
         "ssl_days_until_expiry": 49,
         "ssl_issuer": "Let's Encrypt",
-        "last_deploy_at": "2026-09-10T15:47:49Z",
-        "last_deploy_source": "github"
+        "last_deploy_at": null,
+        "last_deploy_source": null
       },
       "uptime": {
         "last_24h": 100,
@@ -189,16 +189,16 @@
       "health_url": "https://verto.jer-f84.workers.dev",
       "current": {
         "status": "ok",
-        "latency_ms": 757,
+        "latency_ms": 495,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.719Z",
+        "checked_at": "2026-12-08T08:10:12.812Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
         "ssl_days_until_expiry": 49,
         "ssl_issuer": "Let's Encrypt",
-        "last_deploy_at": "2026-11-04T23:12:24Z",
-        "last_deploy_source": "github"
+        "last_deploy_at": null,
+        "last_deploy_source": null
       },
       "uptime": {
         "last_24h": 99.19,
@@ -219,16 +219,16 @@
       "health_url": "https://godirectio.com",
       "current": {
         "status": "ok",
-        "latency_ms": 660,
+        "latency_ms": 537,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.720Z",
+        "checked_at": "2026-12-08T08:10:12.813Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
         "ssl_days_until_expiry": 73,
         "ssl_issuer": "Google Trust Services",
-        "last_deploy_at": "2026-09-21T03:38:54Z",
-        "last_deploy_source": "github"
+        "last_deploy_at": null,
+        "last_deploy_source": null
       },
       "uptime": {
         "last_24h": 100,
@@ -249,9 +249,9 @@
       "health_url": "https://fairwayos.golf",
       "current": {
         "status": "ok",
-        "latency_ms": 762,
+        "latency_ms": 480,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.721Z",
+        "checked_at": "2026-12-08T08:10:12.814Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -279,9 +279,9 @@
       "health_url": "https://stabilitas.jer-f84.workers.dev",
       "current": {
         "status": "ok",
-        "latency_ms": 723,
+        "latency_ms": 494,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.722Z",
+        "checked_at": "2026-12-08T08:10:12.815Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -309,9 +309,9 @@
       "health_url": "https://propria.land",
       "current": {
         "status": "ok",
-        "latency_ms": 1325,
+        "latency_ms": 907,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.723Z",
+        "checked_at": "2026-12-08T08:10:12.816Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -339,9 +339,9 @@
       "health_url": "https://theviapublica.app",
       "current": {
         "status": "ok",
-        "latency_ms": 1344,
+        "latency_ms": 869,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.723Z",
+        "checked_at": "2026-12-08T08:10:12.817Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -369,9 +369,9 @@
       "health_url": "https://transitus.life",
       "current": {
         "status": "ok",
-        "latency_ms": 1484,
+        "latency_ms": 790,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.724Z",
+        "checked_at": "2026-12-08T08:10:12.818Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -399,9 +399,9 @@
       "health_url": "https://custodia.land",
       "current": {
         "status": "ok",
-        "latency_ms": 2140,
+        "latency_ms": 1563,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.725Z",
+        "checked_at": "2026-12-08T08:10:12.819Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -429,16 +429,16 @@
       "health_url": "https://sanctum.garden",
       "current": {
         "status": "ok",
-        "latency_ms": 1269,
+        "latency_ms": 398,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.726Z",
+        "checked_at": "2026-12-08T08:10:12.820Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
         "ssl_days_until_expiry": 79,
         "ssl_issuer": "Google Trust Services",
-        "last_deploy_at": "2026-08-22T04:30:49Z",
-        "last_deploy_source": "github"
+        "last_deploy_at": null,
+        "last_deploy_source": null
       },
       "uptime": {
         "last_24h": 100,
@@ -459,9 +459,9 @@
       "health_url": "https://refugium.life",
       "current": {
         "status": "ok",
-        "latency_ms": 1699,
+        "latency_ms": 760,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.727Z",
+        "checked_at": "2026-12-08T08:10:12.821Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -489,9 +489,9 @@
       "health_url": "https://transit-os.app",
       "current": {
         "status": "ok",
-        "latency_ms": 1956,
+        "latency_ms": 972,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.728Z",
+        "checked_at": "2026-12-08T08:10:12.822Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -519,9 +519,9 @@
       "health_url": "https://haveninnernet.com",
       "current": {
         "status": "ok",
-        "latency_ms": 1302,
+        "latency_ms": 380,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.730Z",
+        "checked_at": "2026-12-08T08:10:12.824Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -549,9 +549,9 @@
       "health_url": "https://taberna.pro",
       "current": {
         "status": "ok",
-        "latency_ms": 1472,
+        "latency_ms": 587,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.730Z",
+        "checked_at": "2026-12-08T08:10:12.825Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -579,9 +579,9 @@
       "health_url": "https://convivium.lovable.app",
       "current": {
         "status": "ok",
-        "latency_ms": 1863,
+        "latency_ms": 898,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.731Z",
+        "checked_at": "2026-12-08T08:10:12.826Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -592,7 +592,7 @@
       },
       "uptime": {
         "last_24h": 100,
-        "last_7d": 99.7,
+        "last_7d": 99.71,
         "last_30d": 99.92,
         "incidents_7d": 2
       },
@@ -609,16 +609,16 @@
       "health_url": "https://8s.rodeo",
       "current": {
         "status": "ok",
-        "latency_ms": 1600,
+        "latency_ms": 400,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.732Z",
+        "checked_at": "2026-12-08T08:10:12.827Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
         "ssl_days_until_expiry": 75,
         "ssl_issuer": "Google Trust Services",
-        "last_deploy_at": "2026-09-10T16:12:06Z",
-        "last_deploy_source": "github"
+        "last_deploy_at": null,
+        "last_deploy_source": null
       },
       "uptime": {
         "last_24h": 100,
@@ -639,16 +639,16 @@
       "health_url": "https://inmotu.jer-f84.workers.dev",
       "current": {
         "status": "ok",
-        "latency_ms": 1631,
+        "latency_ms": 408,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.733Z",
+        "checked_at": "2026-12-08T08:10:12.828Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
         "ssl_days_until_expiry": 49,
         "ssl_issuer": "Let's Encrypt",
-        "last_deploy_at": "2026-08-22T01:36:26Z",
-        "last_deploy_source": "github"
+        "last_deploy_at": null,
+        "last_deploy_source": null
       },
       "uptime": {
         "last_24h": 100,
@@ -669,9 +669,9 @@
       "health_url": "https://rehearso.app",
       "current": {
         "status": "ok",
-        "latency_ms": 2166,
+        "latency_ms": 808,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.734Z",
+        "checked_at": "2026-12-08T08:10:12.829Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -699,16 +699,16 @@
       "health_url": "https://bushi.pro",
       "current": {
         "status": "ok",
-        "latency_ms": 1779,
+        "latency_ms": 519,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.735Z",
+        "checked_at": "2026-12-08T08:10:12.830Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
         "ssl_days_until_expiry": 50,
         "ssl_issuer": "Google Trust Services",
-        "last_deploy_at": "2026-08-21T19:42:45Z",
-        "last_deploy_source": "github"
+        "last_deploy_at": null,
+        "last_deploy_source": null
       },
       "uptime": {
         "last_24h": 100,
@@ -729,16 +729,16 @@
       "health_url": "https://sodalitas.jer-f84.workers.dev",
       "current": {
         "status": "ok",
-        "latency_ms": 1810,
+        "latency_ms": 598,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.736Z",
+        "checked_at": "2026-12-08T08:10:12.831Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
         "ssl_days_until_expiry": 49,
         "ssl_issuer": "Let's Encrypt",
-        "last_deploy_at": "2026-08-12T16:14:12Z",
-        "last_deploy_source": "github"
+        "last_deploy_at": null,
+        "last_deploy_source": null
       },
       "uptime": {
         "last_24h": 100,
@@ -759,16 +759,16 @@
       "health_url": "https://coram.jer-f84.workers.dev",
       "current": {
         "status": "ok",
-        "latency_ms": 1900,
+        "latency_ms": 566,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.736Z",
+        "checked_at": "2026-12-08T08:10:12.832Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
         "ssl_days_until_expiry": 49,
         "ssl_issuer": "Let's Encrypt",
-        "last_deploy_at": "2026-07-30T16:47:10Z",
-        "last_deploy_source": "github"
+        "last_deploy_at": null,
+        "last_deploy_source": null
       },
       "uptime": {
         "last_24h": 100,
@@ -789,9 +789,9 @@
       "health_url": "https://hortus.life",
       "current": {
         "status": "ok",
-        "latency_ms": 2343,
+        "latency_ms": 917,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.741Z",
+        "checked_at": "2026-12-08T08:10:12.834Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -819,16 +819,16 @@
       "health_url": "https://communicare.farm",
       "current": {
         "status": "ok",
-        "latency_ms": 1829,
+        "latency_ms": 478,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.743Z",
+        "checked_at": "2026-12-08T08:10:12.835Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
         "ssl_days_until_expiry": 40,
         "ssl_issuer": "Google Trust Services",
-        "last_deploy_at": "2026-07-27T21:25:55Z",
-        "last_deploy_source": "github"
+        "last_deploy_at": null,
+        "last_deploy_source": null
       },
       "uptime": {
         "last_24h": 100,
@@ -849,16 +849,16 @@
       "health_url": "https://laevo.us",
       "current": {
         "status": "ok",
-        "latency_ms": 1956,
+        "latency_ms": 580,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.744Z",
+        "checked_at": "2026-12-08T08:10:12.836Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
         "ssl_days_until_expiry": 74,
         "ssl_issuer": "Google Trust Services",
-        "last_deploy_at": "2026-09-05T00:46:09Z",
-        "last_deploy_source": "github"
+        "last_deploy_at": null,
+        "last_deploy_source": null
       },
       "uptime": {
         "last_24h": 100,
@@ -879,9 +879,9 @@
       "health_url": "https://flavordoctors.com",
       "current": {
         "status": "ok",
-        "latency_ms": 1913,
+        "latency_ms": 591,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.745Z",
+        "checked_at": "2026-12-08T08:10:12.838Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -909,16 +909,16 @@
       "health_url": "https://auxiliumos.com",
       "current": {
         "status": "ok",
-        "latency_ms": 2013,
+        "latency_ms": 662,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.746Z",
+        "checked_at": "2026-12-08T08:10:12.841Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
         "ssl_days_until_expiry": 74,
         "ssl_issuer": "Google Trust Services",
-        "last_deploy_at": "2026-10-10T14:28:23Z",
-        "last_deploy_source": "github"
+        "last_deploy_at": null,
+        "last_deploy_source": null
       },
       "uptime": {
         "last_24h": 100,
@@ -939,9 +939,9 @@
       "health_url": "https://vigilia.care",
       "current": {
         "status": "ok",
-        "latency_ms": 2431,
+        "latency_ms": 1143,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.747Z",
+        "checked_at": "2026-12-08T08:10:12.842Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -969,9 +969,9 @@
       "health_url": "https://resurrectio.life",
       "current": {
         "status": "ok",
-        "latency_ms": 2549,
+        "latency_ms": 1027,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.748Z",
+        "checked_at": "2026-12-08T08:10:12.843Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -999,9 +999,9 @@
       "health_url": "https://aequitas-os.com",
       "current": {
         "status": "ok",
-        "latency_ms": 2617,
+        "latency_ms": 1124,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.749Z",
+        "checked_at": "2026-12-08T08:10:12.844Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -1012,7 +1012,7 @@
       },
       "uptime": {
         "last_24h": 100,
-        "last_7d": 99.7,
+        "last_7d": 99.71,
         "last_30d": 99.89,
         "incidents_7d": 2
       },
@@ -1029,16 +1029,16 @@
       "health_url": "https://viatutela.jer-f84.workers.dev",
       "current": {
         "status": "ok",
-        "latency_ms": 2389,
+        "latency_ms": 830,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.750Z",
+        "checked_at": "2026-12-08T08:10:12.845Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
         "ssl_days_until_expiry": 49,
         "ssl_issuer": "Let's Encrypt",
-        "last_deploy_at": "2026-11-30T15:57:37Z",
-        "last_deploy_source": "github"
+        "last_deploy_at": null,
+        "last_deploy_source": null
       },
       "uptime": {
         "last_24h": 100,
@@ -1059,9 +1059,9 @@
       "health_url": "https://theschola.app",
       "current": {
         "status": "ok",
-        "latency_ms": 2711,
+        "latency_ms": 1515,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.751Z",
+        "checked_at": "2026-12-08T08:10:12.846Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -1089,9 +1089,9 @@
       "health_url": "https://collegium.help",
       "current": {
         "status": "ok",
-        "latency_ms": 2864,
+        "latency_ms": 1127,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.752Z",
+        "checked_at": "2026-12-08T08:10:12.847Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -1102,7 +1102,7 @@
       },
       "uptime": {
         "last_24h": 100,
-        "last_7d": 99.7,
+        "last_7d": 99.71,
         "last_30d": 99.89,
         "incidents_7d": 2
       },
@@ -1119,9 +1119,9 @@
       "health_url": "https://cormundum.lovable.app",
       "current": {
         "status": "ok",
-        "latency_ms": 3028,
+        "latency_ms": 1301,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.752Z",
+        "checked_at": "2026-12-08T08:10:12.848Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -1149,9 +1149,9 @@
       "health_url": "https://bitoku.app",
       "current": {
         "status": "ok",
-        "latency_ms": 2796,
+        "latency_ms": 1138,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.753Z",
+        "checked_at": "2026-12-08T08:10:12.849Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -1179,9 +1179,9 @@
       "health_url": "https://vrtmethod.lovable.app",
       "current": {
         "status": "ok",
-        "latency_ms": 2800,
+        "latency_ms": 1076,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.754Z",
+        "checked_at": "2026-12-08T08:10:12.849Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -1192,7 +1192,7 @@
       },
       "uptime": {
         "last_24h": 100,
-        "last_7d": 99.7,
+        "last_7d": 99.71,
         "last_30d": 99.92,
         "incidents_7d": 2
       },
@@ -1209,9 +1209,9 @@
       "health_url": "https://heritagecatholic.faith",
       "current": {
         "status": "ok",
-        "latency_ms": 2380,
+        "latency_ms": 658,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.755Z",
+        "checked_at": "2026-12-08T08:10:12.850Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -1239,9 +1239,9 @@
       "health_url": "https://commissio.dev",
       "current": {
         "status": "ok",
-        "latency_ms": 2398,
+        "latency_ms": 650,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.756Z",
+        "checked_at": "2026-12-08T08:10:12.851Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -1269,9 +1269,9 @@
       "health_url": "https://thegreatnave.lovable.app",
       "current": {
         "status": "ok",
-        "latency_ms": 3013,
+        "latency_ms": 778,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.757Z",
+        "checked_at": "2026-12-08T08:10:12.852Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -1299,9 +1299,9 @@
       "health_url": "https://heritage-history.jer-f84.workers.dev",
       "current": {
         "status": "ok",
-        "latency_ms": 2442,
+        "latency_ms": 644,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.758Z",
+        "checked_at": "2026-12-08T08:10:12.853Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -1329,9 +1329,9 @@
       "health_url": "https://thecros.lovable.app",
       "current": {
         "status": "ok",
-        "latency_ms": 3339,
+        "latency_ms": 1397,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.759Z",
+        "checked_at": "2026-12-08T08:10:12.854Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
@@ -1359,16 +1359,16 @@
       "health_url": "https://heritage-kitchen-app.lovable.app",
       "current": {
         "status": "ok",
-        "latency_ms": 3125,
+        "latency_ms": 1314,
         "error": null,
-        "checked_at": "2026-12-08T07:53:52.760Z",
+        "checked_at": "2026-12-08T08:10:12.856Z",
         "checks": {},
         "version": null,
         "dns_ok": true,
         "ssl_days_until_expiry": 31,
         "ssl_issuer": "Google Trust Services",
-        "last_deploy_at": "2026-05-26T15:40:26Z",
-        "last_deploy_source": "github"
+        "last_deploy_at": null,
+        "last_deploy_source": null
       },
       "uptime": {
         "last_24h": 100,
@@ -1391,7 +1391,7 @@
         "status": "unconfigured",
         "latency_ms": null,
         "error": "No health_url configured",
-        "checked_at": "2026-12-08T07:53:52.761Z",
+        "checked_at": "2026-12-08T08:10:12.857Z",
         "checks": {},
         "version": null,
         "dns_ok": null,
