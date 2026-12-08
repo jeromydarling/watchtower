@@ -1,0 +1,31 @@
+{
+  "kind": "incident_opened",
+  "project": {
+    "name": "Verto",
+    "slug": "verto",
+    "repo": "jeromydarling/rezene",
+    "health_url": "https://verto.jer-f84.workers.dev",
+    "critical": false
+  },
+  "prev_status": "ok",
+  "current": {
+    "slug": "verto",
+    "name": "Verto",
+    "status": "down",
+    "http_status": null,
+    "latency_ms": 10255,
+    "checks": {},
+    "version": null,
+    "error": "Timed out after 10s",
+    "checked_at": "2026-12-08T05:56:23.594Z",
+    "dns_ok": true,
+    "dns_error": null,
+    "ssl_days_until_expiry": 49,
+    "ssl_issuer": "Let's Encrypt",
+    "ssl_error": null,
+    "last_deploy_at": "2026-11-04T23:12:24Z",
+    "last_deploy_source": "github"
+  },
+  "narrative": "Verto just went down.\n\nWatchtower tried to reach it at Dec 7, 2026, 11:56 PM Central and got: Timed out after 10s.\n\nLast deploy: 11/4/2026, 5:12:24 PM Central (github).\n\nThis project is tier 2.\n\nRunbook: https://github.com/jeromydarling/watchtower/blob/main/runbooks/verto.md\n\nRepo: https://github.com/jeromydarling/rezene",
+  "urgent": false
+}
