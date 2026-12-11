@@ -1,0 +1,31 @@
+{
+  "kind": "incident_resolved",
+  "project": {
+    "name": "Rehearso",
+    "slug": "rehearso",
+    "repo": "jeromydarling/rehearso",
+    "health_url": "https://rehearso.app",
+    "critical": false
+  },
+  "prev_status": "down",
+  "current": {
+    "slug": "rehearso",
+    "name": "Rehearso",
+    "status": "ok",
+    "http_status": 200,
+    "latency_ms": 1640,
+    "checks": {},
+    "version": null,
+    "error": null,
+    "checked_at": "2026-12-11T18:33:07.605Z",
+    "dns_ok": true,
+    "dns_error": null,
+    "ssl_days_until_expiry": 46,
+    "ssl_issuer": "Google Trust Services",
+    "ssl_error": null,
+    "last_deploy_at": null,
+    "last_deploy_source": null
+  },
+  "narrative": "Rehearso is back up as of Dec 11, 2026, 12:33 PM Central. No action needed.",
+  "urgent": false
+}
