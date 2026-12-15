@@ -1,0 +1,31 @@
+{
+  "kind": "incident_opened",
+  "project": {
+    "name": "Transitus",
+    "slug": "transitus",
+    "repo": "jeromydarling/transitus-be0eceba",
+    "health_url": "https://transitus.life",
+    "critical": false
+  },
+  "prev_status": "ok",
+  "current": {
+    "slug": "transitus",
+    "name": "Transitus",
+    "status": "down",
+    "http_status": null,
+    "latency_ms": 10054,
+    "checks": {},
+    "version": null,
+    "error": "Timed out after 10s",
+    "checked_at": "2026-12-15T22:56:33.090Z",
+    "dns_ok": true,
+    "dns_error": null,
+    "ssl_days_until_expiry": 31,
+    "ssl_issuer": "Google Trust Services",
+    "ssl_error": null,
+    "last_deploy_at": null,
+    "last_deploy_source": null
+  },
+  "narrative": "Transitus just went down.\n\nWatchtower tried to reach it at Dec 15, 2026, 4:56 PM Central and got: Timed out after 10s.\n\nThis project is tier 2.\n\nRunbook: https://github.com/jeromydarling/watchtower/blob/main/runbooks/transitus.md\n\nRepo: https://github.com/jeromydarling/transitus-be0eceba",
+  "urgent": false
+}
