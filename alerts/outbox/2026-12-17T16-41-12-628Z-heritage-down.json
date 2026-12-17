@@ -1,0 +1,31 @@
+{
+  "kind": "incident_opened",
+  "project": {
+    "name": "Heritage Catholic",
+    "slug": "heritage",
+    "repo": "jeromydarling/heritage-catholic",
+    "health_url": "https://heritagecatholic.faith",
+    "critical": false
+  },
+  "prev_status": "ok",
+  "current": {
+    "slug": "heritage",
+    "name": "Heritage Catholic",
+    "status": "down",
+    "http_status": null,
+    "latency_ms": 10258,
+    "checks": {},
+    "version": null,
+    "error": "Timed out after 10s",
+    "checked_at": "2026-12-17T16:41:12.628Z",
+    "dns_ok": true,
+    "dns_error": null,
+    "ssl_days_until_expiry": 30,
+    "ssl_issuer": "Google Trust Services",
+    "ssl_error": null,
+    "last_deploy_at": null,
+    "last_deploy_source": null
+  },
+  "narrative": "Heritage Catholic just went down.\n\nWatchtower tried to reach it at Dec 17, 2026, 10:41 AM Central and got: Timed out after 10s.\n\nThis project is tier 2.\n\nRunbook: https://github.com/jeromydarling/watchtower/blob/main/runbooks/heritage.md\n\nRepo: https://github.com/jeromydarling/heritage-catholic",
+  "urgent": false
+}
