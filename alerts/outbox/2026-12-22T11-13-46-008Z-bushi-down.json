@@ -1,0 +1,31 @@
+{
+  "kind": "incident_opened",
+  "project": {
+    "name": "Bushi",
+    "slug": "bushi",
+    "repo": "jeromydarling/bushi",
+    "health_url": "https://bushi.pro",
+    "critical": false
+  },
+  "prev_status": "ok",
+  "current": {
+    "slug": "bushi",
+    "name": "Bushi",
+    "status": "down",
+    "http_status": null,
+    "latency_ms": 2421,
+    "checks": {},
+    "version": null,
+    "error": "fetch failed",
+    "checked_at": "2026-12-22T11:13:46.008Z",
+    "dns_ok": true,
+    "dns_error": null,
+    "ssl_days_until_expiry": 36,
+    "ssl_issuer": "Google Trust Services",
+    "ssl_error": null,
+    "last_deploy_at": "2026-08-21T19:42:45Z",
+    "last_deploy_source": "github"
+  },
+  "narrative": "Bushi just went down.\n\nWatchtower tried to reach it at Dec 22, 2026, 5:13 AM Central and got: fetch failed.\n\nLast deploy: 8/21/2026, 2:42:45 PM Central (github).\n\nThis project is tier 2.\n\nRunbook: https://github.com/jeromydarling/watchtower/blob/main/runbooks/bushi.md\n\nRepo: https://github.com/jeromydarling/bushi",
+  "urgent": false
+}
